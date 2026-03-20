@@ -18,6 +18,22 @@ return {
 				ensure_installed = { "ts_ls", "rust_analyzer" },
 				handlers = {
 					lsp.default_setup,
+					ts_ls = function()
+						require("lspconfig").ts_ls.setup({
+							settings = {
+								typescript = {
+									preferences = {
+										importModuleSpecifierPreference = "relative",
+									},
+								},
+								javascript = {
+									preferences = {
+										importModuleSpecifierPreference = "relative",
+									},
+								},
+							},
+						})
+					end,
 				},
 			})
 

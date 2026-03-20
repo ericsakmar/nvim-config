@@ -8,7 +8,10 @@ return {
 	config = function()
 		require("nvim-tree").setup({
 			view = {
-				width = 50,
+				width = 40,
+			},
+			git = {
+				-- ignore = false,
 			},
 		})
 	end,
