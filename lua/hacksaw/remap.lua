@@ -40,3 +40,17 @@ vim.keymap.set("n", "<leader>g", [[<cmd>lua require('vim-fugitive-toggle').toggl
 -- eslint
 vim.keymap.set("n", "<leader>fa", ":BiomeFix<cr>", { noremap = true })
 vim.keymap.set("n", "<leader>fi", ":%s/src/..\\/../g<cr>", { noremap = true })
+
+-- quickfix
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "qf",
+  callback = function()
+    vim.keymap.set("n", "dd", function()
+      local items = vim.fn.getqflist()
+      local idx = vim.fn.line(".")
+      table.remove(items, idx)
+      vim.fn.setqflist(items, "r")
+      vim.fn.cursor(math.min(idx, #items), 1)
+    end, { buffer = true, desc = "Remove item from quickfix list" })
+  end,
+})
