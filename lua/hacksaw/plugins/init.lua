@@ -8,14 +8,6 @@ return {
 	"github/copilot.vim",
 
 	{
-		"numToStr/Comment.nvim",
-		opts = {
-			-- add any options here
-		},
-		lazy = false,
-	},
-
-	{
 		"OXY2DEV/markview.nvim",
 		lazy = false,
 
