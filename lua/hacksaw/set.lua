@@ -24,3 +24,6 @@ vim.opt.splitbelow = true
 vim.opt.splitright = true
 
 vim.opt.list = true
+
+-- show diagnostics inline (off by default since 0.11)
+vim.diagnostic.config({ virtual_text = true })
