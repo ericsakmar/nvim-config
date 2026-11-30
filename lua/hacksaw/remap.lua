@@ -1,5 +1,4 @@
 vim.g.mapleader = " "
-vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
 
 -- saving
 vim.keymap.set("n", "<C-s>", "<esc>:w<CR>")
@@ -41,7 +40,6 @@ vim.keymap.set("n", "<leader>g", [[<cmd>lua require('vim-fugitive-toggle').toggl
 
 -- biome
 vim.keymap.set("n", "<leader>fa", ":BiomeFix<cr>", { noremap = true })
-vim.keymap.set("n", "<leader>fi", ":%s/src/..\\/../g<cr>", { noremap = true })
 
 -- quickfix
 vim.api.nvim_create_autocmd("FileType", {

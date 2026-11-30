@@ -9,7 +9,6 @@ return {
 		indent = { enabled = true },
 		input = { enabled = true },
 		picker = { enabled = true },
-		-- lazygit = { enabled = true },
 		notifier = { enabled = true },
 		quickfile = { enabled = true },
 		scroll = { enabled = true },
@@ -45,9 +44,6 @@ return {
 			end,
 			desc = "Rename File",
 		},
-		-- { "<leader>gB", function() Snacks.gitbrowse() end, desc = "Git Browse" },
-		-- { "<leader>gf", function() Snacks.lazygit.log_file() end, desc = "Lazygit Current File History" },
-		-- { "<leader>gg", function() Snacks.lazygit() end, desc = "Lazygit" },
 		{
 			"<leader>un",
 			function()
