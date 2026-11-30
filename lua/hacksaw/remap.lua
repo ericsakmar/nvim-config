@@ -10,7 +10,9 @@ vim.keymap.set("n", "<TAB>", ":bn<CR>")
 vim.keymap.set("n", "<S-TAB>", ":bp<CR>")
 
 -- tree
-vim.keymap.set("n", "<leader>t", "<cmd>NvimTreeToggle<cr>")
+vim.keymap.set("n", "<leader>t", function()
+	Snacks.explorer()
+end)
 
 -- splits
 vim.keymap.set("n", "<C-J>", "<C-W><C-J>")

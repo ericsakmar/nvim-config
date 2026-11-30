@@ -5,8 +5,10 @@ return {
 	opts = {
 		bigfile = { enabled = true },
 		bufdelete = { enabled = true },
+		explorer = { enabled = true },
 		indent = { enabled = true },
 		input = { enabled = true },
+		picker = { enabled = true },
 		-- lazygit = { enabled = true },
 		notifier = { enabled = true },
 		quickfile = { enabled = true },
