@@ -20,7 +20,7 @@ It's safe to re-run.
 ## Manual steps
 
 - **Nerd Font**: install one (e.g. `brew install --cask font-jetbrains-mono-nerd-font`) and set it in your terminal, for the icons in bufferline/lualine.
-- **Copilot**: run `:Copilot setup` in Neovim and sign in.
+- **Copilot**: runs through Neovim's built-in inline completion. Open any file in a git repo and run `:LspCopilotSignIn` once (if you were signed in with copilot.vim before, you already are).
 - **Treesitter parsers and LSP servers** install themselves on first launch, so give Neovim a minute the first time you open it.
 
 ## Layout

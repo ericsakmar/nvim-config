@@ -20,8 +20,10 @@ return {
 		config = function()
 			require("mason").setup({})
 			require("mason-lspconfig").setup({
-				ensure_installed = { "ts_ls", "rust_analyzer", "lua_ls" },
+				ensure_installed = { "ts_ls", "rust_analyzer", "lua_ls", "copilot" },
 			})
+
+			require("hacksaw.copilot").setup()
 
 			-- apply cmp completion capabilities to every server
 			vim.lsp.config("*", {

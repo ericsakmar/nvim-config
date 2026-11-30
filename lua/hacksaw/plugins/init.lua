@@ -5,5 +5,4 @@ return {
 	"tpope/vim-surround",
 	"christoomey/vim-sort-motion", -- TODO replace this with something new?
 	"wcascades/vim-fugitive-toggle",
-	"github/copilot.vim",
 }
