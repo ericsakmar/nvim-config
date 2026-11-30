@@ -15,10 +15,3 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup("hacksaw.plugins")
-
-vim.api.nvim_create_user_command("BiomeFix", function()
-	vim.cmd("write")
-	vim.fn.system("npx biome check --write --unsafe " .. vim.fn.shellescape(vim.fn.expand("%:p")))
-	vim.cmd("edit")
-end, {})
-
