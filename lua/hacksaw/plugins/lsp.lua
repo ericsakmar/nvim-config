@@ -1,8 +1,7 @@
 return {
-	{ "williamboman/mason.nvim" },
-	{ "williamboman/mason-lspconfig.nvim" },
+	{ "mason-org/mason.nvim" },
+	{ "mason-org/mason-lspconfig.nvim" },
 	{ "hrsh7th/cmp-nvim-lsp" },
-	{ "L3MON4D3/LuaSnip" },
 
 	{
 		"neovim/nvim-lspconfig",
@@ -79,17 +78,13 @@ return {
 		"hrsh7th/nvim-cmp",
 		config = function()
 			local cmp = require("cmp")
-			local luasnip = require("luasnip")
+			require("hacksaw.snippets").register()
 
+			-- nvim-cmp expands snippets with the built-in vim.snippet by default
 			cmp.setup({
-				snippet = {
-					expand = function(args)
-						luasnip.lsp_expand(args.body)
-					end,
-				},
 				sources = {
 					{ name = "nvim_lsp" },
-					{ name = "luasnip" },
+					{ name = "snippets" },
 				},
 				mapping = cmp.mapping.preset.insert({
 					["<CR>"] = cmp.mapping.confirm({ select = false }),
